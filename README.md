@@ -2,6 +2,8 @@
 
 给 DeepSeek Harness（DSH）用的个人长期记忆插件。它把值得跨会话保留的内容放进本机 SQLite，自动提取、自动召回、自动遗忘，并从真实工具结果中学习带脱敏证据、可人工复核的避坑经验与候选成功路径；数据只保存在这台电脑上，不上传到任何第三方服务。
 
+仓库：[TC-ai-max/dsh-memory](https://github.com/TC-ai-max/dsh-memory) · 下载：[Releases](https://github.com/TC-ai-max/dsh-memory/releases)
+
 当前版本 **1.2.5**：插件显示名称改为「记忆」（英文界面为 Memory），内部包名、工具名与数据路径保持不变。默认全自动，包含可关闭的自动经验学习；能识别宿主 `isError:false` 但命令退出码非零的真实失败，并要求成功候选与失败尝试在命令意图上相关，避免把随后执行的无关查询误记成替代路径。面板页脚版本与发布包统一，并有回归断言防止漂移。
 
 ## 功能
@@ -59,7 +61,7 @@
 
 要求 DSH 桌面版或兼容宿主。插件运行在宿主进程，使用宿主自带的 Node.js 与 SQLite，无需另装数据库或 npm 依赖。
 
-1. 将仓库的 `dsh-memory` 目录放在任意位置，进入该目录执行 `pnpm pack`（或使用已构建的 `.tgz` 包）。
+1. 从 [Releases](https://github.com/TC-ai-max/dsh-memory/releases) 下载 `local-dsh-memory-1.2.5.tgz`（或克隆本仓库，在仓库根目录执行 `pnpm pack` 自行打包）。
 2. 在 DSH 插件管理中从本地 `.tgz` 安装并启用，或者由已有的 `plugin_manager` 工具安装。
 3. 宿主进程会缓存已加载的版本。**升级后请重启 DSH**；仅切换启用状态或刷新界面不一定重新加载宿主端的 `index.js`。侧栏出现「记忆」且页脚显示 `v1.2.5` 即已加载新版本。
 
