@@ -1,0 +1,42 @@
+{
+  "name": "@local/dsh-memory",
+  "version": "1.2.5",
+  "private": true,
+  "description": "记忆：为 DSH 提供本地优先的全自动长期记忆——自动提取生效、按话题召回注入、按保留期自动软归档遗忘，并从真实工具结果学习带证据、可复核的避坑经验与成功路径，同时支持手动管理、审核、备份与导出。",
+  "license": "MIT",
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "memory", "sqlite"],
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test scripts/test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar"]
+    }
+  }
+}

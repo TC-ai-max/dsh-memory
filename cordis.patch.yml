@@ -1,0 +1,16 @@
+- insert:
+    - id: dsh-memory
+      name: '@local/dsh-memory'
+      config:
+        maxInjectedItems: 12
+        maxInjectedChars: 1600
+        autoExtract: true
+        autoActivate: true
+        autoRecall: true
+        autoForget: true
+        autoExperience: true
+        experienceStaleAfterDays: 30
+        injectPrompt: true
+        forgetAfterDays: 90
+        forgetCheckIntervalMinutes: 30
+        autoRecallItems: 4

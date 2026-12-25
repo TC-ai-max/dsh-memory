@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Memory",
+    "description": "Private, local-first, fully automatic long-term memory for DSH: extract and activate durable preferences, recall and inject relevant memories per turn, and automatically forget idle entries using importance, confidence and recalled use. It also learns from real tool failures and later successes as redacted, evidence-backed, owner-reviewable lessons about paths to avoid or retry. Manual editing, review, restore, deduplication, backup and export remain available."
+  }
+}
